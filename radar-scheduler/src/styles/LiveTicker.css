@@ -1,0 +1,27 @@
+.live-ticker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 16px;
+  margin-bottom: 18px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Pulsing green dot */
+.ticker-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 6px var(--green);
+  flex-shrink: 0;
+  animation: pulse 1.5s infinite;
+}
+
+.ticker-text {
+  flex: 1;
+}
